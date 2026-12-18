@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCEANIC — Restaurant buffet à volonté à Échirolles</title>
+  <meta name="description" content="OCEANIC, restaurant buffet à volonté à Échirolles (38) : fruits de mer, sushis, wok, plancha et desserts maison. Ouvert 7j/7, midi et soir.">
+  <meta name="theme-color" content="#0a2540">
+  <meta property="og:title" content="OCEANIC — Restaurant à Échirolles">
+  <meta property="og:description" content="Buffet à volonté : fruits de mer, sushis, wok, plancha et desserts maison.">
+  <meta property="og:type" content="restaurant">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "OCEANIC",
+    "servesCuisine": ["Fruits de mer", "Asiatique", "Buffet"],
+    "address": { "@type": "PostalAddress", "streetAddress": "À COMPLÉTER", "postalCode": "38130", "addressLocality": "Échirolles", "addressCountry": "FR" },
+    "telephone": "+33400000000",
+    "priceRange": "€€"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Bandeau d'annonce -->
+  <div class="announce">
+    <p>🌊 Ouverture prochaine à Échirolles — toute l'équipe a hâte de vous accueillir !</p>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="OCEANIC — accueil">
+        <img src="assets/logo.svg" alt="" class="logo__img" width="94" height="44">
+        <span class="logo__text">OCEANIC</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#buffet">Le buffet</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#bar">Boissons</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#faq">FAQ</a>
+        <a href="#infos">Infos pratiques</a>
+        <a href="tel:+33400000000" class="btn btn--gold nav__call">📞 Appeler</a>
+      </nav>
+
+      <a href="tel:+33400000000" class="btn btn--gold header__call">📞 04 00 00 00 00</a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__waves" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,16 1440,56 L1440,120 L0,120 Z"/></svg>
+      </div>
+      <div class="container hero__content">
+        <img src="assets/logo.svg" alt="" class="hero__logo" width="220" height="103">
+        <a href="#ouverture" class="badge">✨ Ouverture prochaine à Échirolles</a>
+        <h1>L'océan des saveurs,<br><em>à volonté</em></h1>
+        <p class="hero__lead">Fruits de mer, sushis, wok, plancha et desserts maison : un buffet généreux, renouvelé en continu, au cœur de l'agglomération grenobloise.</p>
+        <div class="hero__ctas">
+          <a href="tel:+33400000000" class="btn btn--gold">Appeler le restaurant</a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Echirolles+38130" target="_blank" rel="noopener" class="btn btn--ghost">Itinéraire</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bande photos défilante -->
+    <section class="strip" aria-label="Aperçu de nos plats">
+      <div class="strip__track">
+        <div class="ph ph--1" data-img="images/strip-1.jpg"><span>Plateau de fruits de mer</span></div>
+        <div class="ph ph--2" data-img="images/strip-2.jpg"><span>Sushis &amp; makis</span></div>
+        <div class="ph ph--3" data-img="images/strip-3.jpg"><span>Plancha minute</span></div>
+        <div class="ph ph--4" data-img="images/strip-4.jpg"><span>Wok</span></div>
+        <div class="ph ph--5" data-img="images/strip-5.jpg"><span>Huîtres</span></div>
+        <div class="ph ph--6" data-img="images/strip-6.jpg"><span>Desserts maison</span></div>
+      </div>
+    </section>
+
+    <!-- Chiffres -->
+    <section class="section stats">
+      <div class="container">
+        <h2 class="section__title">OCEANIC en chiffres</h2>
+        <ul class="stats__grid">
+          <li><strong data-count="350">0</strong><span>couverts</span></li>
+          <li><strong data-count="250" data-suffix="+">0</strong><span>plats chaque jour</span></li>
+          <li><strong data-count="5">0</strong><span>univers culinaires</span></li>
+          <li><strong>7j/7</strong><span>midi &amp; soir</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Ouverture / compte à rebours -->
+    <section class="section opening" id="ouverture">
+      <div class="container opening__inner">
+        <div>
+          <p class="eyebrow">Nouveau à Échirolles</p>
+          <h2>Le compte à rebours est lancé</h2>
+          <p>Suivez-nous sur Instagram et TikTok pour vivre les coulisses de l'ouverture, ou laissez-nous votre e-mail pour être prévenu en avant-première.</p>
+        </div>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><span id="cd-d">--</span><small>jours</small></div>
+          <div><span id="cd-h">--</span><small>heures</small></div>
+          <div><span id="cd-m">--</span><small>min</small></div>
+          <div><span id="cd-s">--</span><small>sec</small></div>
+        </div>
+        <form class="notify" id="notify">
+          <label for="email" class="sr-only">Votre e-mail</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.fr" required>
+          <button type="submit" class="btn btn--gold">Être prévenu</button>
+          <p class="notify__msg" id="notify-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Le buffet -->
+    <section class="section" id="buffet">
+      <div class="container">
+        <p class="eyebrow center">Le buffet</p>
+        <h2 class="section__title">Cinq univers, une seule envie : y retourner</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="ph ph--1 card__img" data-img="images/buffet-entrees.jpg"></div>
+            <div class="card__body">
+              <h3>Entrées &amp; fruits de mer</h3>
+              <ul><li>Huîtres, crevettes, bulots</li><li>Bar à salades</li><li>Rouleaux de printemps</li><li>Charcuterie fine</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="ph ph--2 card__img" data-img="images/buffet-sushi.jpg"></div>
+            <div class="card__body">
+              <h3>Bar à sushis</h3>
+              <ul><li>Sushis &amp; sashimis</li><li>Makis &amp; california</li><li>Temakis</li><li>Poke à composer</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="ph ph--4 card__img" data-img="images/buffet-chaud.jpg"></div>
+            <div class="card__body">
+              <h3>Plats chauds</h3>
+              <ul><li>Riz, nouilles sautées</li><li>Nems, samoussas, beignets</li><li>Brochettes &amp; gratins</li><li>Légumes de saison</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="ph ph--3 card__img" data-img="images/buffet-minute.jpg"></div>
+            <div class="card__body">
+              <h3>Cuisiné minute</h3>
+              <ul><li>Wok à la demande</li><li>Plancha poissons &amp; viandes</li><li>Gambas grillées</li><li>Naans tout chauds</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="ph ph--6 card__img" data-img="images/buffet-desserts.jpg"></div>
+            <div class="card__body">
+              <h3>Desserts</h3>
+              <ul><li>Pâtisseries maison</li><li>Tiramisu &amp; mignardises</li><li>Fruits frais</li><li>Glaces à volonté</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promesse -->
+    <section class="section promise">
+      <div class="container">
+        <h2 class="section__title light">Notre promesse</h2>
+        <div class="promise__grid">
+          <div class="reveal"><div class="promise__icon">🐚</div><h3>La fraîcheur avant tout</h3><p>Des produits de la mer sélectionnés chaque jour et un buffet réapprovisionné en continu tout au long du service.</p></div>
+          <div class="reveal"><div class="promise__icon">🔥</div><h3>Cuisiné sous vos yeux</h3><p>Choisissez vos ingrédients : nos cuisiniers les préparent devant vous au wok ou à la plancha.</p></div>
+          <div class="reveal"><div class="promise__icon">🤝</div><h3>Un accueil chaleureux</h3><p>En famille, entre amis ou entre collègues, une équipe attentive vous reçoit dans un cadre lumineux et spacieux.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section class="section" id="tarifs">
+      <div class="container narrow">
+        <p class="eyebrow center">Tarifs</p>
+        <h2 class="section__title">Nos formules à volonté</h2>
+        <div class="table-wrap reveal">
+          <table class="prices">
+            <thead><tr><th>Adulte</th><th>Midi</th><th>Soir</th></tr></thead>
+            <tbody>
+              <tr><td>Lundi – vendredi</td><td>18,90 €</td><td>25,90 €</td></tr>
+              <tr><td>Samedi</td><td>23,90 €</td><td>27,90 €</td></tr>
+              <tr><td>Dimanche &amp; jours fériés</td><td>27,90 €</td><td>27,90 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="prices">
+            <thead><tr><th>Enfant</th><th colspan="2">Tarif unique</th></tr></thead>
+            <tbody>
+              <tr><td>Moins de 4 ans</td><td colspan="2">Gratuit</td></tr>
+              <tr><td>4 – 6 ans</td><td colspan="2">7,90 €</td></tr>
+              <tr><td>7 – 9 ans</td><td colspan="2">12,90 €</td></tr>
+              <tr><td>10 – 11 ans</td><td colspan="2">14,90 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Prix TTC par personne, service compris, boissons non incluses. Un justificatif d'âge peut être demandé. Pour lutter contre le gaspillage, toute assiette non terminée pourra être facturée. Consommation sur place uniquement.</p>
+      </div>
+    </section>
+
+    <!-- Bar -->
+    <section class="section bar" id="bar">
+      <div class="container bar__inner">
+        <div class="ph ph--5 bar__img reveal" data-img="images/bar.jpg"><span>Oceanic Spritz</span></div>
+        <div class="reveal">
+          <p class="eyebrow">Le bar</p>
+          <h2>L'Oceanic Spritz, notre signature</h2>
+          <p>Bleu lagon, notes d'agrumes et de fleur de sureau : le cocktail maison pour commencer le voyage. À découvrir aux côtés de nos cocktails, bières pression et d'une sélection de vins.</p>
+          <a href="#carte" class="btn btn--gold">Voir la carte des boissons</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carte boissons -->
+    <section class="section" id="carte">
+      <div class="container">
+        <p class="eyebrow center">La carte</p>
+        <h2 class="section__title">Boissons</h2>
+        <div class="menu-grid">
+          <div class="menu-col reveal">
+            <h3>Cocktails</h3>
+            <ul class="menu-list">
+              <li><span>Oceanic Spritz</span><i></i><b>8,50 €</b></li>
+              <li><span>Aperol Spritz</span><i></i><b>7,50 €</b></li>
+              <li><span>Mojito</span><i></i><b>7,50 €</b></li>
+              <li><span>Mojito fruits exotiques</span><i></i><b>8,50 €</b></li>
+              <li><span>Cocktail sans alcool</span><i></i><b>6,50 €</b></li>
+            </ul>
+          </div>
+          <div class="menu-col reveal">
+            <h3>Bières</h3>
+            <ul class="menu-list">
+              <li><span>Pression 25 cl</span><i></i><b>4,00 €</b></li>
+              <li><span>Pression 50 cl</span><i></i><b>7,00 €</b></li>
+              <li><span>Bière asiatique 33 cl</span><i></i><b>4,90 €</b></li>
+            </ul>
+            <h3>Vins</h3>
+            <ul class="menu-list">
+              <li><span>Verre de vin (12 cl)</span><i></i><b>4,50 €</b></li>
+              <li><span>Pichet 50 cl</span><i></i><b>12,00 €</b></li>
+              <li><span>Bouteille 75 cl</span><i></i><b>dès 18 €</b></li>
+              <li><span>Champagne 75 cl</span><i></i><b>49,00 €</b></li>
+            </ul>
+          </div>
+          <div class="menu-col reveal">
+            <h3>Softs</h3>
+            <ul class="menu-list">
+              <li><span>Sodas 33 cl</span><i></i><b>3,90 €</b></li>
+              <li><span>Jus de fruits</span><i></i><b>3,90 €</b></li>
+              <li><span>Eau minérale 1 L</span><i></i><b>4,50 €</b></li>
+            </ul>
+            <h3>Boissons chaudes</h3>
+            <ul class="menu-list">
+              <li><span>Expresso</span><i></i><b>2,20 €</b></li>
+              <li><span>Café gourmand</span><i></i><b>6,90 €</b></li>
+              <li><span>Thé / infusion</span><i></i><b>3,00 €</b></li>
+            </ul>
+          </div>
+        </div>
+        <p class="note center">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. Liste des allergènes disponible sur demande.</p>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="section gallery-sec" id="galerie">
+      <div class="container">
+        <p class="eyebrow center">Galerie</p>
+        <h2 class="section__title">Un avant-goût</h2>
+        <div class="gallery">
+          <button class="ph ph--1 g-item" data-img="images/galerie-1.jpg" aria-label="Agrandir la photo 1"><span>Crevettes</span></button>
+          <button class="ph ph--2 g-item g-item--tall" data-img="images/galerie-2.jpg" aria-label="Agrandir la photo 2"><span>Sushis</span></button>
+          <button class="ph ph--3 g-item" data-img="images/galerie-3.jpg" aria-label="Agrandir la photo 3"><span>Plancha</span></button>
+          <button class="ph ph--4 g-item g-item--wide" data-img="images/galerie-4.jpg" aria-label="Agrandir la photo 4"><span>Plateau de la mer</span></button>
+          <button class="ph ph--5 g-item" data-img="images/galerie-5.jpg" aria-label="Agrandir la photo 5"><span>Wok</span></button>
+          <button class="ph ph--6 g-item" data-img="images/galerie-6.jpg" aria-label="Agrandir la photo 6"><span>Desserts</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <p class="eyebrow center">FAQ</p>
+        <h2 class="section__title">Questions fréquentes</h2>
+        <div class="faq">
+          <details><summary>Quand ouvre OCEANIC ?</summary><p>L'ouverture est prévue prochainement. La date exacte sera annoncée sur nos réseaux sociaux et par e-mail aux personnes inscrites.</p></details>
+          <details><summary>Où se trouve le restaurant ?</summary><p>À Échirolles (38130), dans l'agglomération grenobloise. Un grand parking gratuit est à votre disposition.</p></details>
+          <details><summary>Quels sont les tarifs ?</summary><p>À partir de 18,90 € le midi en semaine pour un adulte. Tous les détails sont dans la rubrique <a href="#tarifs">Tarifs</a>.</p></details>
+          <details><summary>Faut-il réserver ?</summary><p>Ce n'est pas obligatoire, mais conseillé le week-end et pour les groupes. Appelez-nous simplement au 04 00 00 00 00.</p></details>
+          <details><summary>Que trouve-t-on au buffet ?</summary><p>Fruits de mer, sushis, plats chauds, wok et plancha cuisinés minute, et un grand choix de desserts maison.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infos pratiques -->
+    <section class="section infos" id="infos">
+      <div class="container infos__inner">
+        <div class="infos__list">
+          <p class="eyebrow">Infos pratiques</p>
+          <h2>Venir chez OCEANIC</h2>
+          <dl>
+            <dt>📍 Adresse</dt><dd>Adresse à compléter<br>38130 Échirolles</dd>
+            <dt>📞 Téléphone</dt><dd><a href="tel:+33400000000">04 00 00 00 00</a></dd>
+            <dt>🕒 Horaires</dt><dd>7j/7 — midi 11h45 – 14h30<br>soir 18h45 – 22h30</dd>
+            <dt>📱 Réseaux</dt><dd><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a></dd>
+          </dl>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Echirolles+38130" target="_blank" rel="noopener" class="btn btn--gold">Itinéraire</a>
+        </div>
+        <div class="map" id="map">
+          <p>La carte Google Maps dépose des cookies. Cliquez pour l'afficher.</p>
+          <button class="btn btn--ghost" id="map-load">Afficher la carte</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__id">
+        <img src="assets/logo.svg" alt="" class="footer__logo" width="86" height="40" loading="lazy">
+        <strong class="footer__brand">OCEANIC</strong>
+        <p>Restaurant buffet à volonté — Échirolles</p>
+      </div>
+      <a href="tel:+33400000000" class="btn btn--gold">📞 Appeler</a>
+    </div>
+    <div class="container footer__legal">
+      <p>L'abus d'alcool est dangereux pour la santé. À consommer avec modération.</p>
+      <p>© <span id="year"></span> OCEANIC · <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Fermer">×</button>
+    <div class="lightbox__img" id="lightbox-img"></div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
